@@ -45,7 +45,13 @@ Idee → Ebook 60+ pages → PDF → Landing Page → Blog SEO → Ads → Email
 
 ### Prerequis
 
-- [Claude Code](https://claude.ai/code) installe et configure
+```bash
+# macOS / Linux
+npm install -g @anthropic-ai/claude-code
+
+# Verifier l'installation
+claude --version
+```
 
 ### Installation rapide
 
